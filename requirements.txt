@@ -1,0 +1,27 @@
+
+# Data ingestion
+requests>=2.32,<3
+pandas>=2.2,<4
+numpy>=2.0,<3
+
+# Configuration and validation
+python-dotenv>=1.0,<2
+pydantic>=2.10,<3
+
+# Database
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+
+# API
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+
+# Data quality and testing
+pytest>=8.3,<10
+pytest-cov>=6,<8
+
+# Code quality
+ruff>=0.9,<1
+
+# Jupyter
+jupyterlab>=4.3,<5
